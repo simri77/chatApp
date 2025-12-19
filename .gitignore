@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database files (if any local DB)
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Sensitive config files
+config.properties
+.env
+
+# MySQL data (if applicable)
+mysql-data/
